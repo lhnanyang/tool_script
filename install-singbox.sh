@@ -374,8 +374,8 @@ get_config() {
             read -p "请输入 VMess WS 端口 (留空则随机 10000-60000): " USER_PORT_VMESS_WS
             PORT_VMESS_WS="${USER_PORT_VMESS_WS:-$(rand_port)}"
         fi
-        read -p "请输入 VMess WS 路径 (留空默认 /vmess-ws): " USER_VMESS_WS_PATH
-        VMESS_WS_PATH="${USER_VMESS_WS_PATH:-/vmess-ws}"
+        read -p "请输入 VMess WS 路径 (留空默认 /iotwss): " USER_VMESS_WS_PATH
+        VMESS_WS_PATH="${USER_VMESS_WS_PATH:-/iotwss}"
         [[ ! "$VMESS_WS_PATH" =~ ^/ ]] && VMESS_WS_PATH="/$VMESS_WS_PATH"
         VMESS_WS_UUID=$(rand_uuid)
         info "VMess WS 端口: $PORT_VMESS_WS | 路径: $VMESS_WS_PATH"
@@ -389,8 +389,8 @@ get_config() {
             read -p "请输入 VLESS TLS+WS 端口 (留空则随机 10000-60000): " USER_PORT_VLESS_WS_TLS
             PORT_VLESS_WS_TLS="${USER_PORT_VLESS_WS_TLS:-$(rand_port)}"
         fi
-        read -p "请输入 VLESS TLS+WS 路径 (留空默认 /vless-ws): " USER_VLESS_WS_TLS_PATH
-        VLESS_WS_TLS_PATH="${USER_VLESS_WS_TLS_PATH:-/vless-ws}"
+        read -p "请输入 VLESS TLS+WS 路径 (留空默认 /iotwss): " USER_VLESS_WS_TLS_PATH
+        VLESS_WS_TLS_PATH="${USER_VLESS_WS_TLS_PATH:-/iotwss}"
         [[ ! "$VLESS_WS_TLS_PATH" =~ ^/ ]] && VLESS_WS_TLS_PATH="/$VLESS_WS_TLS_PATH"
         VLESS_WS_TLS_UUID=$(rand_uuid)
         info "VLESS TLS+WS 端口: $PORT_VLESS_WS_TLS | 路径: $VLESS_WS_TLS_PATH | SNI: $VMESS_SNI"
@@ -404,8 +404,8 @@ get_config() {
             read -p "请输入 VLESS WS 端口 (留空则随机 10000-60000): " USER_PORT_VLESS_WS
             PORT_VLESS_WS="${USER_PORT_VLESS_WS:-$(rand_port)}"
         fi
-        read -p "请输入 VLESS WS 路径 (留空默认 /vless-ws): " USER_VLESS_WS_PATH
-        VLESS_WS_PATH="${USER_VLESS_WS_PATH:-/vless-ws}"
+        read -p "请输入 VLESS WS 路径 (留空默认 /iotwss): " USER_VLESS_WS_PATH
+        VLESS_WS_PATH="${USER_VLESS_WS_PATH:-/iotwss}"
         [[ ! "$VLESS_WS_PATH" =~ ^/ ]] && VLESS_WS_PATH="/$VLESS_WS_PATH"
         VLESS_WS_UUID=$(rand_uuid)
         info "VLESS WS 端口: $PORT_VLESS_WS | 路径: $VLESS_WS_PATH"
